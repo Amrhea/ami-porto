@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amirul — 3D Artist &amp; Game Technology Student Portfolio</title>
+  <meta name="description" content="Single-page personal portfolio of Amirul Mukminin Muhammad Nur Hartono, a Game Technology student focused on 3D Art, with additional experience in UI/UX Design and game development.">
+  <meta name="theme-color" content="#102B3B">
+  <link rel="stylesheet" href="css/styles.css?v=3">
+  <script src="vendor/model-viewer-umd.min.js" defer></script>
+  <script src="js/content.js?v=3" defer></script>
+  <script src="js/app.js?v=3" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- SECTION 01 — NAVIGATION BAR -->
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main">
+    <!-- SECTION 02 — HERO SECTION -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <h1 class="hero__heading" id="hero-heading">Hi, I'm Amirul.</h1>
+          <p class="hero__role" id="hero-title">3D Artist &amp; UI/UX Designer</p>
+          <p class="hero__description" id="hero-description">
+            I'm a Game Technology student interested in creating 3D assets for games. I also have experience in UI/UX Design and collaborative game development.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" id="hero-primary-cta" href="#artwork">
+              Explore My 3D Art
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a class="btn btn--secondary" id="hero-secondary-cta" href="#projects">
+              View Game Projects
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03 — PROFILE / CREATIVE FOCUS -->
+    <section class="focus-strip" id="profile" aria-labelledby="focus-strip-label">
+      <div class="container">
+        <p class="focus-strip__label" id="focus-strip-label">Creative Focus &amp; Primary Tool</p>
+        <ul class="focus-strip__list" id="focus-strip-list"></ul>
+        <div class="profile-summary" id="profile-summary"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 04 — FEATURED 3D ARTWORK -->
+    <section class="section" id="artwork" aria-labelledby="artwork-heading">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="section-eyebrow">3D Portfolio</span>
+          <h2 id="artwork-heading">Selected 3D Artwork</h2>
+          <p>A collection of 3D artwork and assets I've created.</p>
+        </div>
+
+        <div class="bento-grid" id="featured-artwork-grid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 05 — MY SKILLS & CONTRIBUTIONS -->
+    <section class="section section--tint" id="contributions" aria-labelledby="contributions-heading">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="section-eyebrow">Roles &amp; Experience</span>
+          <h2 id="contributions-heading">What I Can Contribute</h2>
+          <p>Roles I've practiced across personal 3D studies and collaborative university game projects.</p>
+        </div>
+
+        <div class="contrib-grid" id="contributions-grid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 06 — GAME PROJECTS -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="section-eyebrow">Collaborative Work</span>
+          <h2 id="projects-heading">Game Projects</h2>
+          <p>Some of the game projects I've participated in.</p>
+        </div>
+
+        <div class="games-grid" id="home-games-grid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 07 — FAQ -->
+    <section class="section section--tint" id="faq" aria-labelledby="faq-heading">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <span class="section-eyebrow">Quick Answers</span>
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+          <p>A brief overview of my focus, software, and the kinds of projects included in this portfolio.</p>
+          <div class="faq-intro__accent" aria-hidden="true"></div>
+        </div>
+
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 08 — CALL TO ACTION & CONTACT -->
+    <section class="cta-section" id="contact" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-banner__content">
+            <span class="cta-banner__eyebrow">Get in Touch</span>
+            <h2 id="cta-heading">Let's Connect!</h2>
+            <p id="cta-description">
+              I'm always interested in learning, collaborating, and exploring new opportunities in the game industry.
+            </p>
+            <a class="btn btn--accent" id="cta-button" href="#contact-cards">
+              Contact Me
+              <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+
+          <div class="cta-banner__art" aria-hidden="true">
+            <div class="cta-block cta-block--tall">
+              <span class="cta-block__kicker">Primary Goal</span>
+              <span class="cta-block__value">3D Artist for Games</span>
+            </div>
+            <div class="cta-block--stack">
+              <div class="cta-block cta-block--mint">
+                <span class="cta-block__kicker">Tool</span>
+                <span class="cta-block__value">Blender</span>
+              </div>
+              <div class="cta-block cta-block--yellow">
+                <span class="cta-block__kicker">Based In</span>
+                <span class="cta-block__value">Surabaya, ID</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-strip" id="contact-cards" aria-label="Direct contact links"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION 09 — FOOTER -->
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <!-- IN-PAGE DETAIL MODAL (3D Artwork & Game Project Details without leaving the page) -->
+  <dialog class="detail-modal" id="detail-modal" aria-labelledby="modal-title">
+    <div class="detail-modal__shell">
+      <div class="detail-modal__header">
+        <div>
+          <span class="section-eyebrow" id="modal-eyebrow">Details</span>
+          <h2 class="detail-modal__title" id="modal-title"></h2>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close details">
+          <span aria-hidden="true">×</span>
+        </button>
+      </div>
+      <div class="detail-modal__body" id="modal-body"></div>
+      <div class="detail-modal__footer" id="modal-footer"></div>
+    </div>
+  </dialog>
+
+  <noscript>
+    <div class="container" style="padding: 1.5rem 0;">
+      <p>Please enable JavaScript to view the interactive 3D artwork gallery, game project cards, and FAQ accordion.</p>
+    </div>
+  </noscript>
+</body>
+</html>
