@@ -333,7 +333,7 @@ main[id] {
 
 .hero__top-note {
   position: relative;
-  z-index: 3;
+  z-index: 4;
   align-self: flex-start;
 }
 
@@ -357,9 +357,9 @@ main[id] {
 .hero__wordmark {
   position: absolute;
   inset-inline: 0;
-  top: 50%;
-  transform: translateY(-54%);
-  z-index: 1;
+  top: 62%;
+  transform: translateY(-50%);
+  z-index: 3;
   margin: 0;
   text-align: center;
   font-size: clamp(4.6rem, 17vw, 15.5rem);
@@ -367,7 +367,8 @@ main[id] {
   line-height: 0.9;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: var(--ink);
+  color: #EAEAEA;
+  mix-blend-mode: difference;
   user-select: none;
   pointer-events: none;
   white-space: nowrap;
@@ -397,7 +398,7 @@ main[id] {
 
 .hero__bottom-row {
   position: relative;
-  z-index: 3;
+  z-index: 4;
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
