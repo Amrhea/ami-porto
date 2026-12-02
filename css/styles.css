@@ -1499,8 +1499,8 @@ main[id] {
   }
 
   .hero__wordmark {
-    top: 38%;
-    font-size: clamp(3.6rem, 20vw, 6.2rem);
+    top: 63%;
+    font-size: clamp(3.4rem, 18.5vw, 5.4rem);
   }
 
   .hero__portrait {
