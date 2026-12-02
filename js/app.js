@@ -53,12 +53,12 @@
   var LEFT_NAV = [
     { key: "home", label: "Home", href: "#home" },
     { key: "profile", label: "Profile", href: "#profile" },
-    { key: "artwork", label: "3D Art", href: "#artwork" },
-    { key: "projects", label: "Games", href: "#projects" }
+    { key: "artwork", label: "3D Art", href: "#artwork" }
   ];
 
   var RIGHT_NAV = [
-    { key: "faq", label: "FAQ", href: "#faq" },
+    { key: "contributions", label: "Roles", href: "#contributions" },
+    { key: "projects", label: "Games", href: "#projects" },
     { key: "contact", label: "Contact", href: "#contact" }
   ];
 
@@ -681,7 +681,6 @@
     renderFeaturedArtwork();
     renderContributions();
     renderGames();
-    renderFaq();
     renderContact();
     renderFooter();
     setupModal();
