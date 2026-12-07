@@ -127,6 +127,91 @@ window.PORTFOLIO = {
       year: "",
       project: "3D Lighting & Environment Render",
       isPlaceholder: false
+    },
+    {
+      slug: "magic-sword",
+      type: "model",
+      featured: false,
+      title: "Magic Sword",
+      category: "Interactive 3D · Prop",
+      description:
+        "Interactive 3D stylized magic sword prop modeled in Blender. Drag to rotate and zoom in to inspect the details.",
+      model: "assets/models/magic-sword.glb",
+      poster: "",
+      cameraOrbit: "30deg 74deg 135%",
+      alt: "Interactive 3D Magic Sword prop model",
+      tools: ["Blender"],
+      year: "",
+      project: "3D Prop Asset",
+      isPlaceholder: false
+    },
+    {
+      slug: "cute-ice-cream",
+      type: "model",
+      featured: false,
+      title: "Cute Ice Cream",
+      category: "Interactive 3D · Stylized Prop",
+      description:
+        "Interactive 3D stylized cute ice cream model created in Blender. Rotate and zoom manually to view every angle.",
+      model: "assets/models/cute-ice-cream.glb",
+      poster: "",
+      cameraOrbit: "25deg 75deg 150%",
+      alt: "Interactive 3D Cute Ice Cream stylized model",
+      tools: ["Blender"],
+      year: "",
+      project: "3D Stylized Asset",
+      isPlaceholder: false
+    },
+    {
+      slug: "broken-house-rocco",
+      type: "model",
+      featured: false,
+      title: "Broken House (Rocco)",
+      category: "Interactive 3D · Environment",
+      description:
+        "3D broken house environment asset created in Blender for the Rocco and The Haunted Forest game project.",
+      model: "assets/models/broken-house-rocco.glb",
+      poster: "",
+      cameraOrbit: "35deg 70deg 128%",
+      alt: "Interactive 3D Broken House environment asset from Rocco and The Haunted Forest",
+      tools: ["Blender"],
+      year: "",
+      project: "Rocco and The Haunted Forest",
+      isPlaceholder: false
+    },
+    {
+      slug: "trashcan-trashbin",
+      type: "model",
+      featured: false,
+      title: "Trashcan & Trashbin",
+      category: "Interactive 3D · Environment Prop",
+      description:
+        "Interactive 3D trashcan and trashbin prop set modeled in Blender for game environments.",
+      model: "assets/models/trashcan-trashbin.glb",
+      poster: "",
+      cameraOrbit: "30deg 72deg 130%",
+      alt: "Interactive 3D Trashcan and Trashbin prop models",
+      tools: ["Blender"],
+      year: "",
+      project: "3D Environment Props",
+      isPlaceholder: false
+    },
+    {
+      slug: "pines-tree",
+      type: "model",
+      featured: false,
+      title: "Pines Tree",
+      category: "Interactive 3D · Environment",
+      description:
+        "Interactive 3D pine tree environment asset modeled in Blender for stylized outdoor game scenes.",
+      model: "assets/models/pines-tree.glb",
+      poster: "",
+      cameraOrbit: "25deg 74deg 148%",
+      alt: "Interactive 3D Pines Tree environment asset model",
+      tools: ["Blender"],
+      year: "",
+      project: "3D Environment Asset",
+      isPlaceholder: false
     }
   ],
 

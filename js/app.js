@@ -238,8 +238,19 @@
     var grid = $("#featured-artwork-grid");
     if (!grid) return;
 
-    var items = (DATA.artworks || []).slice(0, 4);
+    var items = DATA.artworks || [];
     if (!items.length) return;
+
+    var modelCount = items.filter(isModelArtwork).length;
+    var staticCount = items.length - modelCount;
+    var metaEl = $("#artwork-meta");
+    if (metaEl) {
+      metaEl.textContent =
+        String(modelCount).padStart(2, "0") +
+        " INTERACTIVE GLB · " +
+        String(staticCount).padStart(2, "0") +
+        " STATIC RENDER";
+    }
 
     grid.innerHTML = items
       .map(function (art, index) {
@@ -249,11 +260,13 @@
         if (isModel) {
           var posterAttr = art.poster ? ' poster="' + esc(art.poster) + '"' : "";
           var orbitAttr = art.cameraOrbit ? ' camera-orbit="' + esc(art.cameraOrbit) + '"' : "";
+          var loadingAttr = index < 2 ? ' loading="eager"' : ' loading="lazy"';
           mediaHtml =
             '<span class="media-tag">Interactive 3D</span>' +
             '<model-viewer src="' + esc(art.model || "") + '" alt="' + esc(art.alt || art.title) + '"' +
               posterAttr +
               orbitAttr +
+              loadingAttr +
               ' camera-controls touch-action="pan-y" shadow-intensity="1" exposure="1" interaction-prompt="none">' +
             "</model-viewer>" +
             '<span class="viewer-hint">Drag to rotate · Scroll/pinch to zoom</span>';
@@ -271,7 +284,7 @@
             '<div class="art-card__body">' +
               '<div class="art-card__meta">' +
                 "<span>" + esc(art.category || (isModel ? "Interactive 3D" : "Static Render")) + "</span>" +
-                "<span>0" + (index + 1) + "</span>" +
+                "<span>" + String(index + 1).padStart(2, "0") + "</span>" +
               "</div>" +
               '<h3 class="art-card__title">' +
                 '<button type="button" class="card-title-btn" data-open-art="' + index + '">' + esc(art.title || "Untitled Artwork") + "</button>" +
@@ -399,7 +412,7 @@
   }
 
   function openArtworkModal(index) {
-    var list = (DATA.artworks || []).slice(0, 4);
+    var list = DATA.artworks || [];
     var art = list[index];
     if (!art) return;
 
