@@ -97,17 +97,17 @@ window.PORTFOLIO = {
       isPlaceholder: false
     },
     {
-      slug: "sword",
+      slug: "legend-sword",
       type: "model",
       featured: false,
-      title: "Sword",
+      title: "Legend Sword",
       category: "Interactive 3D · Prop",
       description:
-        "Interactive 3D sword prop modeled in Blender. Drag to orbit around the blade and handle details.",
-      model: "assets/models/pedang.glb",
+        "Interactive 3D Legend Sword prop modeled in Blender. Drag to orbit around the blade and handle details.",
+      model: "assets/models/legend-sword.glb",
       poster: "",
       cameraOrbit: "30deg 74deg 138%",
-      alt: "Interactive 3D sword weapon prop model",
+      alt: "Interactive 3D Legend Sword weapon prop model",
       tools: ["Blender"],
       year: "",
       project: "3D Prop Asset",
@@ -136,7 +136,7 @@ window.PORTFOLIO = {
       category: "Interactive 3D · Prop",
       description:
         "Interactive 3D stylized magic sword prop modeled in Blender. Drag to rotate and zoom in to inspect the details.",
-      model: "assets/models/magic-sword.glb?v=3",
+      model: "assets/models/magic-sword.glb?v=6",
       poster: "",
       cameraOrbit: "30deg 74deg 135%",
       alt: "Interactive 3D Magic Sword prop model",
@@ -187,7 +187,7 @@ window.PORTFOLIO = {
       category: "Interactive 3D · Environment Prop",
       description:
         "Interactive 3D trashcan and trashbin prop set modeled in Blender for game environments.",
-      model: "assets/models/trashcan-trashbin.glb?v=2",
+      model: "assets/models/trashcan-trashbin.glb?v=3",
       poster: "",
       cameraOrbit: "30deg 72deg 130%",
       alt: "Interactive 3D Trashcan and Trashbin prop models",
