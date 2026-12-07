@@ -136,7 +136,7 @@ window.PORTFOLIO = {
       category: "Interactive 3D · Prop",
       description:
         "Interactive 3D stylized magic sword prop modeled in Blender. Drag to rotate and zoom in to inspect the details.",
-      model: "assets/models/magic-sword.glb",
+      model: "assets/models/magic-sword.glb?v=2",
       poster: "",
       cameraOrbit: "30deg 74deg 135%",
       alt: "Interactive 3D Magic Sword prop model",
@@ -153,7 +153,7 @@ window.PORTFOLIO = {
       category: "Interactive 3D · Stylized Prop",
       description:
         "Interactive 3D stylized cute ice cream model created in Blender. Rotate and zoom manually to view every angle.",
-      model: "assets/models/cute-ice-cream.glb",
+      model: "assets/models/cute-ice-cream.glb?v=2",
       poster: "",
       cameraOrbit: "25deg 75deg 150%",
       alt: "Interactive 3D Cute Ice Cream stylized model",
