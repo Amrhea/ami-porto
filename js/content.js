@@ -136,7 +136,7 @@ window.PORTFOLIO = {
       category: "Interactive 3D · Prop",
       description:
         "Interactive 3D stylized magic sword prop modeled in Blender. Drag to rotate and zoom in to inspect the details.",
-      model: "assets/models/magic-sword.glb?v=2",
+      model: "assets/models/magic-sword.glb?v=3",
       poster: "",
       cameraOrbit: "30deg 74deg 135%",
       alt: "Interactive 3D Magic Sword prop model",
@@ -170,7 +170,7 @@ window.PORTFOLIO = {
       category: "Interactive 3D · Environment",
       description:
         "3D broken house environment asset created in Blender for the Rocco and The Haunted Forest game project.",
-      model: "assets/models/broken-house-rocco.glb",
+      model: "assets/models/broken-house-rocco.glb?v=2",
       poster: "",
       cameraOrbit: "35deg 70deg 128%",
       alt: "Interactive 3D Broken House environment asset from Rocco and The Haunted Forest",
@@ -187,7 +187,7 @@ window.PORTFOLIO = {
       category: "Interactive 3D · Environment Prop",
       description:
         "Interactive 3D trashcan and trashbin prop set modeled in Blender for game environments.",
-      model: "assets/models/trashcan-trashbin.glb",
+      model: "assets/models/trashcan-trashbin.glb?v=2",
       poster: "",
       cameraOrbit: "30deg 72deg 130%",
       alt: "Interactive 3D Trashcan and Trashbin prop models",
